@@ -24,3 +24,6 @@ This exercise demonstrated how a firewall filters traffic based on configured ru
 - Allowing SSH ensured secure access remained open.  
 
 Firewall management is an important part of securing systems and networks.
+
+---
+✅ This project demonstrates basic firewall management skills and provides hands-on experience with configuring and testing network traffic filtering.
